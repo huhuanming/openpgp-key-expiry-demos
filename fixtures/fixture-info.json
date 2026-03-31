@@ -1,0 +1,6 @@
+{
+  "uid": "expiry-demo <demo@example.invalid>",
+  "keyCreatedUnix": 1735689600,
+  "keyExpiresUnix": 1735776000,
+  "note": "Fake public key for local verification demos only."
+}

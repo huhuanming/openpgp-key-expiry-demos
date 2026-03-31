@@ -1,0 +1,6 @@
+{
+  "kind": "openpgp-key-expiry-demo",
+  "note": "This is a fake fixture generated for cross-platform verification demos.",
+  "createdForTest": "2025-01-01T12:00:00Z",
+  "expectedBehavior": "signature was created before key expiry"
+}

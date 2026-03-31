@@ -1,0 +1,11 @@
+{
+  "name": "openpgp-key-expiry-node-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "openpgp": "5.11.3"
+  }
+}
